@@ -1,5 +1,3 @@
-choice of modules:
-
 **Web**
 * Major module: Use a Framework as backend.
 * Minor module: Use a front-end framework or toolkit.

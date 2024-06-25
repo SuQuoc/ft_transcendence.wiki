@@ -1,4 +1,5 @@
 # Useful Django Packages
+Italic headers are the ones we want to use
 
 ## _1. Django Rest Framework (DRF)_
 - **Description**: A powerful and flexible toolkit for building Web APIs.

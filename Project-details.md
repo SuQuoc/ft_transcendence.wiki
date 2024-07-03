@@ -9,6 +9,6 @@
     - no: life is easy
 
 - User profile page, dependent on viewer:??
-    others: name, avatar, online_status, match-history, stats: wins and losses
-    own: others + email, friendlist, 2fa-status
+    - others: name, avatar, online_status, match-history, stats: wins and losses
+    - own: others + email, friendlist, 2fa-status
 

@@ -39,5 +39,6 @@ Files:
 We ignore the following flags:
 - E501: line too long
 - F401: module imported but unused
+- F841: local variable 'x' is assigned to but never used
 
 

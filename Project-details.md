@@ -1,0 +1,9 @@
+
+# User-Management
+
+- Every logged-in user can see the match-history of all users. 
+
+- Are users allowed to delete their profile?
+    - yes:
+        - match-history will be changed with a protected user (with an id_0 and username "Deleted User")
+    - no: life is easy

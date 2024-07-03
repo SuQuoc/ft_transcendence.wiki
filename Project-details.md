@@ -12,3 +12,4 @@
     - others: name, avatar, online_status, match-history, stats: wins and losses
     - own: others + email, friendlist, 2fa-status
 
+- do we need a username for login and a nickname for the game??

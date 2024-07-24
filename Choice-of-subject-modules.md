@@ -1,3 +1,18 @@
+**Summary**
+* Major module: Use a Framework as backend.
+* Minor module: Use a front-end framework or toolkit.
+* Minor module: Use a database for the backend.
+* Major module: Standard user management, authentication, users across tournaments.
+* Major module: Implementing a remote authentication.
+* Major module: Remote players
+* Major module: Implement Two-Factor Authentication (2FA) and JWT.  
+
+**And 2 of the ones below:**
+* (Minor module: Support on all devices.)
+* (Minor module: Expanding Browser Compatibility.)
+* (Minor module: Multiple language supports.)
+* (Minor module: Add accessibility for Visually Impaired Users.)
+
 **Web**
 * Major module: Use a Framework as backend.
 * Minor module: Use a front-end framework or toolkit.

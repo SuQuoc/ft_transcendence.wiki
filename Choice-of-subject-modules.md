@@ -6,8 +6,8 @@
 * Major module: Implementing a remote authentication.
 * Major module: Remote players
 * Major module: Implement Two-Factor Authentication (2FA) and JWT.  
-
-**And 2 of the ones below:**
+* Major module: Designing the Backend as Microservices.
+**And 2 of the ones below if we are bored:**
 * (Minor module: Support on all devices.)
 * (Minor module: Expanding Browser Compatibility.)
 * (Minor module: Multiple language supports.)

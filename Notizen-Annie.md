@@ -13,6 +13,8 @@
 2) We can download the current version of the collections and the environment from Hoppscotsch Website
 3) A whole collection can only be tested in the CLI wtith: hopp test -e envfile.json collectionfile.json
 
+As an alternative we can run the complete collection with a generated command line after having setup a token.
+
 # Testing with VS Code extension "REST Client"
 
 When Hoppscotch is not working we can use the "REST Client" extension from VS Code (file example under src/registration/project/project/test.res for the moment)

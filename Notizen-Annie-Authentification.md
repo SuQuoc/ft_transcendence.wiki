@@ -2,6 +2,7 @@
 
 With Django we can build HTTP requests and responses with the django.http module.
 To create REST API request and responses easier (not parsing each header content for example) we decided to user the Django REST Framework.
+We can use serialiser to get easily django objects from json data.
 
 # DJANGO rest_framework.authtoken
 

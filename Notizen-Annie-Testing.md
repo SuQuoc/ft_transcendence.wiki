@@ -19,4 +19,11 @@ As an alternative we can run the complete collection with a generated command li
 
 When Hoppscotch is not working we can use the "REST Client" extension from VS Code (file example under src/registration/project/project/test.res for the moment)
 
-# drei
+
+# Testing with Django
+
+[to be continued]
+
+# Testing with Playwright
+
+[to be continued]

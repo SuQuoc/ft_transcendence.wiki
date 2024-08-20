@@ -18,7 +18,8 @@ As an alternative we can run the complete collection with a generated command li
 # Testing with VS Code extension "REST Client"
 
 When Hoppscotch is not working or to make quick tests we can use the "REST Client" extension from VS Code (file examples under tests/rest_api_extension_tests)
-It is important to change the vscode extension setting 'rest-client.rememberCookiesForSubsequentRequest' to avoid sending request with cookies and JWT that we created previously.
+
+It is important to change the vscode extension setting 'rest-client.rememberCookiesForSubsequentRequest' to 'false' to avoid sending request with cookies and JWT that we created previously.
 
 # Testing with Django
 

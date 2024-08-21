@@ -13,7 +13,7 @@ the url contains:
 * can be seen in the intra / API app we created
 * hardcoded as 'https://localhost:8000/callback'
 
-## scope: public (setup when we created the ft_transcendence app in the intra)
+## scope
 * can be seen in the intra / API app we created
 * hardcoded as 'public' since we do not need any other authorisation **_because we do not buy CS :-(_**
 
@@ -21,6 +21,23 @@ the url contains:
 * is generated in backend
 
 ## response type:
-can have different values depending on the grant type we want 42 to use
-* code:  means we want to receive an authorisation code which has a short lifetime 
-[to be finished]
+
+OAuth 2.0 defines four flows to get an access token. These flows are called grant types. [Deciding which one is suited for your case](https://auth0.com/docs/get-started/authentication-and-authorization-flow/which-oauth-2-0-flow-should-i-use) depends mostly on your application type
+
+### code: For the Authorization Code grant
+
+used by Web Apps executing on a server. This is also used by mobile apps, using the Proof Key for Code 
+https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow
+
+### token: For Implicit Flow with Form Post
+
+used by JavaScript-centric apps (Single-Page Applications) executing on the user's browser.
+not recomended
+
+### xxx: Resource Owner Password Flow
+
+used by highly-trusted apps.
+
+### xxx: Client Credentials Flow
+
+used for machine-to-machine communication.

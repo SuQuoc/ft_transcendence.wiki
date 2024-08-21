@@ -2,42 +2,39 @@
 * https://auth0.com/intro-to-iam/what-is-oauth-2#how-does-oauth-20-work
 * https://auth0.com/docs/authenticate/protocols/oauth
 
-# create a url with a random code
+# 1. Authorisation Grants
+
+RFC 6749 defines 4 types of grants used by the client to obtain an access token as well as an extensibility mechanism for defining additional types (not seen in the 42 API documentation).
+
+## 1. 1. Authorisation Code (for apps running on a web server)
+
+## 1. 2. Implicit (for clients without a secret, but now they should use the Authorization Code grant with PKCE)
+
+## 1. 3. Ressource Owner Credentials (only for first-party apps)
+
+## 1. 4. Client Credentials (for application access without a user present)
+
+
+# 2. create a url with a random code
 
 the url contains:
-## client_id of 42 API 
+## 2. 1. client_id of 42 API 
 * can be seen in the intra / API app we created
 * setup as environment variable
 
-## redirect uri
+## 2. 2. redirect uri
 * can be seen in the intra / API app we created
 * hardcoded as 'https://localhost:8000/callback'
 
-## scope
+## 2. 3. scope
 * can be seen in the intra / API app we created
 * hardcoded as 'public' since we do not need any other authorisation **_because we do not buy CS :-(_**
 
-## state: a random string different for each oauth2 workflow
+## 2. 4. state: a random string different for each oauth2 workflow
 * is generated in backend
 
-## response type:
-
-OAuth 2.0 defines four flows to get an access token. These flows are called grant types. [Deciding which one is suited for your case](https://auth0.com/docs/get-started/authentication-and-authorization-flow/which-oauth-2-0-flow-should-i-use) depends mostly on your application type
-
-### code: For the Authorization Code grant
-
-used by Web Apps executing on a server. This is also used by mobile apps, using the Proof Key for Code 
-https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow
-
-### token: For Implicit Flow with Form Post
-
-used by JavaScript-centric apps (Single-Page Applications) executing on the user's browser.
-not recomended
-
-### xxx: Resource Owner Password Flow
-
-used by highly-trusted apps.
-
-### xxx: Client Credentials Flow
-
-used for machine-to-machine communication.
+## 2. 5. response type:
+according to RFC 6749 Section 3.1.1, it can have either the value 
+- "code" for Authorization Code Grant
+- "token" for Implicit Grant 
+- some other key for registred extensions which is not used by the 42 api)

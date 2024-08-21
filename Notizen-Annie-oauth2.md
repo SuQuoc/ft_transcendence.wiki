@@ -25,6 +25,9 @@ Since we are building a single page application we will use the Authorization Co
 
 # 2. the PKCE-enhanced Authorisation Code Flow
 
+OAuth 2.0 public clients utilizing the Authorization Code Grant are susceptible to the authorization code interception attack.
+The RFC7636 describes the attack as well as a technique to mitigate against the threat through the use of PKCE 
+
 ![PKCE-enhanced-authorisation-code-flow](https://images.ctfassets.net/cdy7uua7fh8z/3pstjSYx3YNSiJQnwKZvm5/33c941faf2e0c434a9ab1f0f3a06e13a/auth-sequence-auth-code-pkce.png)
 
 ## 1. create a url with a random code

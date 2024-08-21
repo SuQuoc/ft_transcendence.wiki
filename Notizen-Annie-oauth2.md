@@ -5,15 +5,23 @@
 # 1. Authorisation Grants
 
 RFC 6749 defines 4 types of grants used by the client to obtain an access token as well as an extensibility mechanism for defining additional types (not seen in the 42 API documentation).
+Since we are building a single page application we will use the Authorization Code grant type with PKCE
 
 ## 1. 1. Authorisation Code (for apps running on a web server)
 
+![Authorisation-code-flow-diagram](https://images.ctfassets.net/cdy7uua7fh8z/7mWk9No612EefC8uBidCqr/821eb60b0aa953b0d8e4afe897228844/Auth-code-flow-diagram.png)
+
 ## 1. 2. Implicit (for clients without a secret, but now they should use the Authorization Code grant with PKCE)
+
+![Implicit-flow-diagram](https://images.ctfassets.net/cdy7uua7fh8z/6m0uE4E7Hpzbdhyh9dEuYK/e36c910ff47a7540bf27e23c02822624/auth-sequence-implicit-form-post.png)
 
 ## 1. 3. Ressource Owner Credentials (only for first-party apps)
 
+![Resource-owner-credentials-flow-diagram](https://images.ctfassets.net/cdy7uua7fh8z/4EeYNcnVX1RFcTy5z4lP4v/c3e4d22e6f8bf558caf07338a7388097/ROP_Grant.png)
+
 ## 1. 4. Client Credentials (for application access without a user present)
 
+![Client-credentials-flow-diagram](https://images.ctfassets.net/cdy7uua7fh8z/4Ph562CAccmCUkKNXuEIlQ/47581872e40e87b2cca95aecf7f42c5b/diagram.png)
 
 # 2. create a url with a random code
 

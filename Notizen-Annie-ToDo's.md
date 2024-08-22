@@ -1,0 +1,1 @@
+should we ask the user to accept cookies and else what should we do

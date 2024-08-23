@@ -11,20 +11,27 @@ Git hooks are scripts that are executed automatically at specific points in the 
 
 ***
 
-you can skip the hook by using --no-verify
+1) you can skip the hook by using --no-verify
 > git commit --no-verify -m "Your commit message"
 
 > git push --no-verify
 
-since we still want to push code according to our internal guideline, we will then run
+2) since we still want to push code according to our internal guideline, we will then run
 
 > git reset --soft HEAD~
 
-> make the missing changes and corrections to pass the linter etc.
+3) make the missing changes and corrections to pass the linter etc. and push to the remote repo
 
 > git commit with a new commit message
 
 > git push -f
+
+if the changes in 3) are done on another pc, when pulling the changes on the original pc we should do 
+
+> git fetch origin
+
+> git reset --hard origin/branch-name
+
 
 ***
 To setup the hooks we should save bash scripts in the appropriates files in the .git/hooks directory of our repo

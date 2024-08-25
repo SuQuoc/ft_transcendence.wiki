@@ -1,8 +1,14 @@
 
-[RFC 6265 - HTTP State Management Mechanism](https://datatracker.ietf.org/doc/html/rfc6265)
-# Cookies
+
+# 1. API Requests
 
 [RFC 2616 - Hypertext Transfer Protocol -- HTTP/1.1](https://datatracker.ietf.org/doc/html/rfc2616)
+
+# 2. Cookies
+
+[RFC 6265 - HTTP State Management Mechanism](https://datatracker.ietf.org/doc/html/rfc6265)
+
+[RFC 6265 - Draft includuing the SameSite attribute](https://datatracker.ietf.org/doc/draft-ietf-httpbis-rfc6265bis/)
 
 **When the user is successfully signing or logging in, the registration API is sending back a Set-Cookie in the header of the response with two cookies seperated by a comma:**
 - access
@@ -37,4 +43,4 @@ one set-cookie-string that contains at least a name-value-pair value but can als
 The front end sends then in every other request to all APIs (registration, user_management, game) the access cookie.
 
 
-# Json Web Tokens
+# 3. JSON Web Tokens (JWT)

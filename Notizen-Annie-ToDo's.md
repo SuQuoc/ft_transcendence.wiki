@@ -5,3 +5,5 @@ logout/delete/change password: check wie wir am besten tun
 - neue token und cookies mit gültigkeit in der vergangenheit erstellen (alte JWT werden automatisch blacklistet)
 
 django cron job um die blacklist zu bereinigen
+
+change the path of the cookie for refresh - should be /registration/ ??

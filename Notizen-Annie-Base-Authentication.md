@@ -25,22 +25,25 @@ one set-cookie-string that contains at least a name-value-pair value but can als
 * cookie-pair: "access=[JWT]" or "refresh=[JWT]"
 > see next chapter
 * domain-av: "Domain=[domain]"
-> to which host it will be sent. Browser should reject cookies that do not have the same domain name.
+> domain of the host the cookies will be sent to
 * expires-av: "Expires=[sane cookie date]
 > some browser do not support Max-Age, in this case the expires-av counts. It is the date when the cookie expires.
 * httponly-av: "HttpOnly"
->
+> will be sent over http or https
 * max-age-av: "Max-Age=[non zero digit]
 > number of seconds until the cookie expires
 * path-av: "Path=/"
-> browser will incluse the cookie in request only if the path of the uri-request matches or is a subdirectory
+> cookie will only be sent if the path of the uri-request matches or is a subdirectory
 * SameSite=Strict
->
+> cookie will only be sent when requests come from the same domain.
+> this is not supported by all browser - so CSRF builtin protection from Django is still needed.
 * Secure
->
+> will only be sent over secured connection (in our cases https and not http)
 
 
 The front end sends then in every other request to all APIs (registration, user_management, game) the access cookie.
-
+When the access cookie is expired, a request with refresh cookie is sent to the registration API and the response is a new access token as well as a new refresh token 
 
 # 3. JSON Web Tokens (JWT)
+
+[RFC 7519 - JSON Web Token (JWT)](https://datatracker.ietf.org/doc/html/rfc7519)

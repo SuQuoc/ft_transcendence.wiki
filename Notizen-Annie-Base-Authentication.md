@@ -13,6 +13,7 @@
 **When the user is successfully signing or logging in, the registration API is sending back a Set-Cookie in the header of the response with two cookies seperated by a comma:**
 - access
 - refresh
+
 Set-Cookie Headers can be ignored by the browser only if the response of the API is informational / 100 level .
 
 
@@ -46,4 +47,25 @@ When the access cookie is expired, a request with refresh cookie is sent to the 
 
 # 3. JSON Web Tokens (JWT)
 
-[RFC 7519 - JSON Web Token (JWT)](https://datatracker.ietf.org/doc/html/rfc7519)
+[RFC 7519 - JSON Web Token (JWT)](https://www.rfc-editor.org/info/rfc7519)
+
+We are creating two JWTs (access and refresh tokens) after signing in, login and refreshing the access token.
+Our tokens contain the following information
+### Header
+- "alg": "RS256"
+> see Signature
+- "typ": "JWT"
+> (optional) recommended to be JWT - could have been JWS or JWE [to be continued](https://codecurated.com/blog/introduction-to-jwt-jws-jwe-jwa-jwk/)
+
+### Payload
+- "exp": 1724663345
+> Expiration Time claim (optional): identifies the expiration time on or after which the JWT MUST NOT be accepted for processing.
+- "iat": 1724661545
+> Issued at claim (optional)
+- "jti": "db00494437eb45b097ef3ddd379d625d"
+> JWT ID claim (optional) - there should be no collision
+"user_id": "582b7bb4-ecfb-45e4-ba5e-5cf10460539c"
+> the only information that we share since the user-id does not give any information.
+
+## Signature
+>

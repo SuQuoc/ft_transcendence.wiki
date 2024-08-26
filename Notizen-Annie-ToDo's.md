@@ -7,3 +7,6 @@ logout/delete/change password: check wie wir am besten tun
 django cron job um die blacklist zu bereinigen
 
 change the path of the cookie for refresh - should be /registration/ ??
+
+Is our algorithm for JWT the best choice - see JWS [here](https://codecurated.com/blog/introduction-to-jwt-jws-jwe-jwa-jwk/)
+Are we allowed to use simple JWT????

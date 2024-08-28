@@ -14,3 +14,4 @@ Are we allowed to use simple JWT????
 verify email by signup / change email adress
 
 password verification rules
+bei username gross und klein erlauben

@@ -12,3 +12,5 @@ Is our algorithm for JWT the best choice - see JWS [here](https://codecurated.co
 Are we allowed to use simple JWT????
 
 verify email by signup / change email adress
+
+password verification rules

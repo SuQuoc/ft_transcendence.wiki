@@ -15,3 +15,5 @@ verify email by signup / change email adress
 
 password verification rules
 bei username gross und klein erlauben
+
+cookies: should i sign the cookies on top of the signed JWT, to make sure that the other attributes are not changed?

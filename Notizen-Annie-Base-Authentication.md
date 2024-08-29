@@ -30,7 +30,7 @@ one set-cookie-string that contains at least a name-value-pair value but can als
 * expires-av: "Expires=[sane cookie date]
 > some browser do not support Max-Age, in this case the expires-av counts. It is the date when the cookie expires.
 * httponly-av: "HttpOnly"
-> will be sent over http or https
+> The HttpOnly attribute limits the scope of the cookie to HTTP requests. It means that the JS Code will never have access to it.
 * max-age-av: "Max-Age=[non zero digit]
 > number of seconds until the cookie expires
 * path-av: "Path=/"
@@ -68,4 +68,4 @@ Our tokens contain the following information
 > the only information that we share since the user-id does not give any information.
 
 ## Signature
->
+> Asymetric signatures. Only Registration has the private key to sign the JWTs. All the services can verify the signature with the public key but they cannot manipulate them.

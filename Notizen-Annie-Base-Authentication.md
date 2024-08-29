@@ -69,3 +69,7 @@ Our tokens contain the following information
 
 ## Signature
 > Asymetric signatures. Only Registration has the private key to sign the JWTs. All the services can verify the signature with the public key but they cannot manipulate them.
+
+# 4. Same Origin Policy
+
+We use Cross Origin Ressource Sharinge (CORS)

@@ -43,7 +43,7 @@ the url contains:
 
 ### 2. 3. scope
 * can be seen in the intra / API app we created
-* hardcoded as 'public' since we do not need any other authorisation **_because we do not buy CS :-(_**
+* hardcoded as 'public' since we do not need any other authorisation
 
 ### 2. 4. state: a random string different for each oauth2 workflow
 * is generated in backend

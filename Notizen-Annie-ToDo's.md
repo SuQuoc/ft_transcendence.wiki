@@ -19,3 +19,5 @@ bei username gross und klein erlauben
 signup with the same user when not restarting the server does not work correctly
 
 cookies: should i sign the cookies on top of the signed JWT, to make sure that the other attributes are not changed?
+
+do we need to use 2fa for change_password if enabled?

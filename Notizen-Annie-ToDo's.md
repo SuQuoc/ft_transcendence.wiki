@@ -16,6 +16,8 @@ verify email by signup / change email adress
 password verification rules
 bei username gross und klein erlauben
 
+nginx error pages show "nginx" which we should avoid because it gives info the the attackers
+
 signup with the same user when not restarting the server does not work correctly
 
 cookies: should i sign the cookies on top of the signed JWT, to make sure that the other attributes are not changed?

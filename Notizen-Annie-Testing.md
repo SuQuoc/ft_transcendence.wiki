@@ -28,3 +28,29 @@ It is important to change the vscode extension setting 'rest-client.rememberCook
 # Testing with Playwright
 
 [to be continued]
+
+# Testing with VSCode extension
+
+`{
+    "rest-client.environmentVariables": {
+        "$shared": {
+            "base_url": "https://localhost:8000",
+            "username1": "transcendence42vienna+1@gmail.com",
+            "current_password1": "Pass1234!",
+            "username2-1": "transcendence42vienna+2-1@gmail.com",
+            "username2-2": "transcendence42vienna+2-2@gmail.com",
+            "current_password2": "Pass1234!",
+            "new_password2": "5678?Word",
+            "username3": "transcendence42vienna+3@gmail.com",
+            "current_password3": "Annie1234!",
+            "new_password3": "Pass1234!",
+            "username4": "transcendence42vienna+4@gmail.com",
+            "current_password4": "Pass1234!",
+            "new_password4": "4567?Word",
+            "username5": "transcendence42vienna+2@gmail.com",
+            "displayname5": "ProCoder5",
+            "current_password5": "Pass1234!",
+            "new_password5": "4567!Word"
+        }
+    }
+}`

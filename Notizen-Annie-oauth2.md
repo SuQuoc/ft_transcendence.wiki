@@ -11,6 +11,8 @@ Since we are building a single page application we will use the Authorization Co
 
 [diagram](https://images.ctfassets.net/cdy7uua7fh8z/7mWk9No612EefC8uBidCqr/821eb60b0aa953b0d8e4afe897228844/Auth-code-flow-diagram.png)
 
+concerns: authorization code is visible in the browser
+
 ### 1. 2. Implicit (for clients without a secret, but now they should use the Authorization Code grant with PKCE)
 
 [diagram](https://images.ctfassets.net/cdy7uua7fh8z/6m0uE4E7Hpzbdhyh9dEuYK/e36c910ff47a7540bf27e23c02822624/auth-sequence-implicit-form-post.png)

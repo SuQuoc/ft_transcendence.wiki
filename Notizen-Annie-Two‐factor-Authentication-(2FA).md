@@ -1,3 +1,5 @@
+https://www.kaspersky.com/blog/types-of-two-factor-authentication/48446/
+
 Two-factor authentication requires users to present two of the following types of authentication factors:
 
 - Something they know (traditionally a password)

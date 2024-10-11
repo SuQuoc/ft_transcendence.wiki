@@ -11,3 +11,5 @@ Also the responses show infos for example server: nginx https://cheatsheetseries
 check if cookies secure: https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes
 
 https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
+
+https://docs.djangoproject.com/en/5.1/topics/email/#email-backends >> ist es sicher???

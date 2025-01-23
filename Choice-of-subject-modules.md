@@ -5,14 +5,13 @@
 * Major module: Standard user management, authentication, users across tournaments.
 * Major module: Implementing a remote authentication.
 * Major module: Remote players
+* Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.
 * Major module: Implement Two-Factor Authentication (2FA) and JWT.  
-* Major module: Designing the Backend as Microservices.  
-
-**And 2 of the ones below if we are bored:**
-* (Minor module: Support on all devices.)
-* (Minor module: Expanding Browser Compatibility.)
-* (Minor module: Multiple language supports.)
-* (Minor module: Add accessibility for Visually Impaired Users.)
+* Major module: Designing the Backend as Microservices.
+* Minor module: Support on all devices.
+* Minor module: Expanding Browser Compatibility.
+* Minor module: Add accessibility for Visually Impaired Users.
+* Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.
 
 **Web**
 * Major module: Use a Framework as backend.
@@ -27,7 +26,7 @@
 **Gameplay and user experience**
 * Major module: Remote players
 * ~~Major module: Multiplayers (more than 2 in the same game).~~
-* Major module: Add Another Game with User History and Matchmaking.
+* ~~Major module: Add Another Game with User History and Matchmaking.~~
 * ~~Minor module: Game Customization Options.~~
 * ~~Major module: Live chat.~~
 
@@ -37,22 +36,22 @@
 
 **Cybersecurity**
 * ~~Major module: Implement WAF/ModSecurity with Hardened Configuration and HashiCorp Vault for Secrets Management.~~
-* ~~Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.~~
+* Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.
 * Major module: Implement Two-Factor Authentication (2FA) and JWT.
 
 **Devops**
-* Major module: Infrastructure Setup for Log Management.
-* Minor module: Monitoring system.
-* ~~Major module: Designing the Backend as Microservices.~~
+* ~~Major module: Infrastructure Setup for Log Management.~~
+* ~~Minor module: Monitoring system.~~
+* Major module: Designing the Backend as Microservices.
 
 **Graphics**
 * ~~Major module: Use of advanced 3D techniques.~~
 
 **Accessibility**
-* (Minor module: Support on all devices.)
-* (Minor module: Expanding Browser Compatibility.)
-* (Minor module: Multiple language supports.)
-* (Minor module: Add accessibility for Visually Impaired Users.)
+* Minor module: Support on all devices.)
+* Minor module: Expanding Browser Compatibility.)
+* ~~Minor module: Multiple language supports.~~
+* Minor module: Add accessibility for Visually Impaired Users.
 * ~~Minor module: Server-Side Rendering (SSR) Integration~~
 
 **Server-Side Pong**

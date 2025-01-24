@@ -11,7 +11,6 @@
 * Minor module: Support on all devices.
 * Minor module: Expanding Browser Compatibility.
 * Minor module: Add accessibility for Visually Impaired Users.
-* Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.
 
 **Web**
 * Major module: Use a Framework as backend.

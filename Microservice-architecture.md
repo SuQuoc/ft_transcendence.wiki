@@ -7,13 +7,13 @@ The project is seperated into 3 micro services, with each having its own databas
 
 
 ## Registration
-Handles the signup, login and authentication. 
+Handles the signup, login and authentication. Responsable for creating the JWT, which will be checked to use the other microservices.
 
 ## User-Management
- Displayname, profile, picture, friends and online status
+Handles the users profile information like displayname, avatar picture, friends and online status.
 
 ## Game
-Pong game logic, matchmaking- and tournament-games
+Hanldes the pong game logic, matchmaking- and tournament-system. Provides game statistics.
 
 # Sources
 General microservice structure to read up on: https://microservices.io/patterns/data/database-per-service.html
